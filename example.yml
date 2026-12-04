@@ -1,0 +1,8 @@
+name: dahuin
+stages:
+  - skill: HTML / CSS / JS
+    learned: Update the page with the DOM
+  - skill: Java
+    learned: Design classes and objects
+  - skill: Cursor / ChatGPT
+    learned: Debug and verify fixes
